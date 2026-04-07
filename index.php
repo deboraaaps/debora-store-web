@@ -34,7 +34,8 @@ include 'includes/navbar.php';
                     <div style="height: 200px; overflow: hidden;">
                         <img src="assets/img/<?php echo $row['image']; ?>" class="card-img-top w-100 h-100" style="object-fit: cover;" alt="<?php echo $row['name']; ?>">
                     </div>
-                    
+
+                    <!-- card body -->
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title fw-bold"><?php echo $row['name']; ?></h5>
                         <p class="card-text text-muted small flex-grow-1">
